@@ -54,7 +54,7 @@ I write C and C++ on Linux: an IRC server, a shell, multithreaded programs and D
  
 ## 💼 Experience
  
-**Database Administrator (Teradata), Vodafone** · Mar 2023 – Mar 2025
+**Database Administrator (Teradata), Vodafone** · Mar 2023 – Mar 2024
  
 - Led the clean-up of about 1 TB of obsolete data
 - Built a dashboard to track the clean-up and storage usage
